@@ -1,0 +1,169 @@
+body
+{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif;
+font-size: 16px;
+line-height: 1.6;
+color: blue;
+background-color: rgb(236, 231, 223);
+
+}
+a{
+    color: blueviolet;
+}
+.navbar{
+    background-color: rgb(154, 82, 82);
+    padding: 15px;
+    text-align: center;
+}
+.navbar ul{
+    margin:0;
+    list-style:none;
+}
+.navbar li{
+  
+   display:inline-block;
+   margin: 5px 15px;
+}
+.navbar a{
+    text-decoration: none;
+    font-weight: bold;
+}
+.navbar a:hover{
+    color:brown;
+}
+.hero{
+    background-color: beige;
+    text-align: center;
+    padding: 20px 10px;
+}
+.hello{
+    margin: 0;
+    font-weight: bold;
+    color: rgb(43, 43, 130);
+}
+.hero h1{
+margin: 2px 0;
+font-size: 20px;
+}
+.hero h3 {
+color: blue;
+font-size: 10px;
+margin: 0 0 10px 0;
+}
+.intro{
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    font-weight: bold;
+}
+.btn{
+    display: inline;
+    margin: 5px;
+    padding: 10px 20px;
+    background-color: blue;
+    color: rgb(186, 160, 125);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+
+}
+.btn:hover{
+    background-color: rgb(76, 76, 117);
+}
+.section{
+  padding: 60px 20px;
+  text-align: center;  
+}
+.section h2{
+    font-size: 34px;
+    margin-top: 0;
+}
+.about-image{
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px 20px;
+}
+.about-image img{
+    border-radius: 20px;
+
+}
+.about-text{
+    display: inline-block;
+    vertical-align: top;
+    max-width: 420px;
+    margin: 10px 20px;
+    text-align: left;
+    font-weight: bold;
+}
+.card{
+    display: inline-block;
+    vertical-align: top;
+    width: 140px;
+    height: 160px;
+    margin: 10px;
+    padding: 20px;
+    background-color: rgb(246, 244, 248);
+    border: 1px solid rgb(168, 91, 91);
+    border-radius: 10px;
+    text-align: left;
+    border-top :5px solid blue;
+
+}
+.card :hover{
+    border-color:blue;
+}
+.card h3{
+    margin-top: 0;
+    color: blue;
+}
+
+.project {
+    height: 400px;
+}
+.form-box{
+    max-width: 400px;
+    margin: 20px auto 0 auto;
+    padding: 25px;
+    border:1px solid rgb(120, 89, 148) ;
+    border-radius: 8px;
+    text-align: left;
+
+}
+label{
+    font-weight: bold;
+}
+input,textarea{
+    width: 150px;
+    margin: 5px 0 15px 0;
+    border: 1px solid rgb(94, 15, 168);
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+textarea{
+    height:100px;
+
+}
+button{
+    padding: 12px 26px;
+    background-color: rgb(36, 36, 195);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.gray{
+    background-color: rgb(20, 61, 93);
+
+}
+.footer{
+    padding: 25px 20px;
+    background-color: rgb(56, 56, 165);
+    color: white;
+    text-align: center;
+
+}
+.footer p{
+    margin: 0 0 5px 0;
+}
